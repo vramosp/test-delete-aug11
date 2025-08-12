@@ -29,7 +29,12 @@ export default function Page() {
             <section>
                 <ContextAlert className="mb-6" />
                 <h1 className="mb-4">Netlify Platform Starter - Next.js</h1>
-                <p className="mb-6 text-lg">Get started with Next.js and Netlify in seconds.</p>
+                <p className="mb-6 text-lg">
+                    A comprehensive Next.js starter template showcasing Netlify's platform capabilities. 
+                    This project demonstrates serverless functions, edge computing, dynamic content generation, 
+                    and seamless deployment workflows. Perfect for building modern web applications with 
+                    server-side rendering, API routes, and global CDN distribution.
+                </p>
                 <Link href="https://docs.netlify.com/frameworks/next-js/overview/" className="btn btn-lg sm:min-w-64">
                     Read the Docs
                 </Link>
